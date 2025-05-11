@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"Your Name","email":"your.email@example.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/chatbotVisual23EE9A4D7B7D43DE8E826E0BD1D7A387.pbiviz.json"
+			}
+		],
+		"visual": {"name":"chatbotVisual","displayName":"Python Chatbot","guid":"chatbotVisual23EE9A4D7B7D43DE8E826E0BD1D7A387","visualClassName":"Visual","version":"1.0.0.0","description":"Custom chatbot visual that connects to Python backend","supportUrl":"https://example.com","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}

@@ -1,0 +1,62 @@
+{
+    "dataRoles": [
+      {
+        "displayName": "Query Data",
+        "name": "queryData",
+        "kind": "Grouping"
+      },
+      {
+        "displayName": "Response Data",
+        "name": "responseData",
+        "kind": "Measure"
+      }
+    ],
+    "dataViewMappings": [
+      {
+        "conditions": [
+          {
+            "queryData": {
+              "min": 0,
+              "max": 1
+            },
+            "responseData": {
+              "min": 0,
+              "max": 1
+            }
+          }
+        ],
+        "categorical": {
+          "categories": {
+            "for": {
+              "in": "queryData"
+            }
+          },
+          "values": {
+            "for": {
+              "in": "responseData"
+            }
+          }
+        }
+      }
+    ],
+    "objects": {
+      "chatSettings": {
+        "displayName": "Chat Settings",
+        "properties": {
+          "apiUrl": {
+            "displayName": "API URL",
+            "type": { "text": true }
+          },
+          "headerText": {
+            "displayName": "Header Text",
+            "type": { "text": true }
+          },
+          "buttonColor": {
+            "displayName": "Button Color",
+            "type": { "fill": { "solid": { "color": true } } }
+          }
+        }
+      }
+    },
+    "privileges": []
+  }
